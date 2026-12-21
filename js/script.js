@@ -127,32 +127,41 @@ const sections = {
 
         <div class="projects-list">
 
-          <div class="project-link" data-project="nvip">
+          <button type="button" class="project-link" data-project="nvip">
             <span class="project-number">01</span>
 
             <span>
               <strong>NVIP</strong>
               <small>Vehicle Identification & Patrol System</small>
             </span>
-          </div>
+          </button>
 
-          <div class="project-link" data-project="ssa">
+          <button type="button" class="project-link" data-project="ssa">
             <span class="project-number">02</span>
 
             <span>
               <strong>Project 25 SSA</strong>
               <small>Security System Dashboard</small>
             </span>
-          </div>
+          </button>
 
-          <div class="project-link" data-project="jammming">
+          <button type="button" class="project-link" data-project="jammming">
             <span class="project-number">03</span>
 
             <span>
               <strong>Jammming</strong>
               <small>React Music Search & Playlist App</small>
             </span>
-          </div>
+          </button>
+
+          <button type="button" class="project-link" data-project="smart-dashboard">
+            <span class="project-number">04</span>
+
+            <span>
+              <strong>Smart Dashboard</strong>
+              <small>React Weather, News & Markets App</small>
+            </span>
+          </button>
 
         </div>
 
@@ -327,7 +336,6 @@ const sections = {
   `
 };
 
-
 /* ======================================
    PROJECT IMAGE HINT
 ====================================== */
@@ -351,7 +359,6 @@ const addImageHint = () => {
 
   container.after(hint);
 };
-
 
 /* ======================================
    PROJECT IMAGE INTERACTION
@@ -407,7 +414,6 @@ const setupProjectImages = () => {
 
   addImageHint();
 };
-
 
 /* ======================================
    PROJECT DISPLAY
@@ -520,7 +526,7 @@ const showProject = (projectId) => {
         <div class="project-images">
 
           <img
-            src="images/jammming.png"
+            src="images/jammming-music-player/jammming.png"
             class="project-screenshot"
             alt="Jammming project screenshot"
           >
@@ -587,11 +593,66 @@ const showProject = (projectId) => {
     `;
   }
 
+  /* SMART DASHBOARD */
+
+  if (projectId === "smart-dashboard") {
+    html = `
+      <div class="project-details">
+
+        <span class="project-type">
+          PERSONAL DASHBOARD APPLICATION
+        </span>
+
+        <h3>Smart Dashboard</h3>
+
+        <p>
+          A React dashboard with a world clock, weather forecast, news,
+          market widgets, a daily quote and film lists. News, quotes and
+          movies load through small server functions that keep the API key
+          private and check what they receive. The layout works on phones
+          in portrait and landscape, and was tested on a real device.
+        </p>
+
+        <div class="project-tech-stack">
+          <span>React</span>
+          <span>Vite</span>
+          <span>React Router</span>
+          <span>Netlify Functions</span>
+          <span>Open-Meteo API</span>
+          <span>TMDB API</span>
+          <span>Git</span>
+          <span>GitHub</span>
+        </div>
+
+        <div class="project-actions">
+          <a href="https://smart-dashboard-btz.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-action-btn primary-action">LIVE DEMO</a>
+          <a href="https://github.com/Butiza-hub/smart-dashboard" target="_blank" rel="noopener noreferrer" class="project-action-btn">VIEW CODE</a>
+        </div>
+
+        <div class="project-images">
+
+          <img
+            src="images/smart-dashboard/landing.png"
+            class="project-screenshot"
+            alt="Smart Dashboard landing page with a large clock over a mountain scene"
+          >
+
+          <img
+            src="images/smart-dashboard/weather.png"
+            class="project-screenshot"
+            alt="Smart Dashboard weather page with current conditions and a 7-day forecast"
+          >
+
+        </div>
+
+      </div>
+    `;
+  }
+
   projectContent.innerHTML = html;
 
   setupProjectImages();
 };
-
 
 /* ======================================
    CONTACT NETWORK ANIMATION
@@ -651,7 +712,6 @@ const setupContactAnimation = () => {
   });
 };
 
-
 /* ======================================
    MAIN NAVIGATION
 ====================================== */
@@ -691,7 +751,6 @@ navButtons.forEach((btn) => {
     }
   });
 });
-
 
 /* ======================================
    INITIAL PAGE

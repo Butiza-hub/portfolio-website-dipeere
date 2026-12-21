@@ -2006,3 +2006,20 @@ body {
         max-width: 95%;
     }
 }
+
+/* ======================================
+   PROJECT BUTTONS AND KEYBOARD FOCUS
+====================================== */
+
+.projects-showcase button.project-link {
+    width: 100%;
+    box-sizing: border-box;
+
+    font: inherit;
+    text-align: left;
+}
+
+:focus-visible {
+    outline: 2px solid #35c7ff;
+    outline-offset: 2px;
+}
