@@ -10,31 +10,29 @@ const sections = {
     <h2>About Me</h2>
 
     <p>
-      I am a motivated professional with a background in business management, logistics, and operations.
-      I bring strong organisational, communication, problem-solving, and decision-making skills developed
-      through practical professional experience.
+      I am a junior front-end developer who came to code from business management, logistics and
+      operations. Running a business taught me to plan ahead, make decisions with incomplete
+      information and keep people informed. I now bring those habits to building web applications.
     </p>
 
     <p>
-      I am currently developing my skills in full-stack web development, working with HTML, CSS,
-      JavaScript, Git, GitHub, the command line, and React. Through practical projects, I have gained
-      experience in building responsive user interfaces, implementing interactive JavaScript functionality,
-      managing projects with version control, and deploying web applications online.
+      I work with HTML, CSS, JavaScript and React, and I use Git, GitHub and the command line to manage
+      my work. I have four live projects, listed under Projects, from a security-system dashboard to a
+      React music app that I rebuilt on a different API when Spotify restricted access. My newest,
+      Smart Dashboard, keeps its API key on server functions and was tested on a real phone.
     </p>
 
     <p>
-      I enjoy solving problems, developing ideas from concept into working applications, and continuously
-      expanding my technical knowledge. My goal is to combine my professional and business experience
-      with software development skills to create practical, user-focused digital solutions and continue
-      growing as a full-stack developer.
+      I am studying full-stack development with Codecademy, including testing with Mocha and Chai.
+      My goal is to keep growing as a full-stack developer and to build practical software that is
+      easy to use.
     </p>
 
     <ul class="about-highlights">
-      <li>💼 Business Management, Logistics & Operations Background</li>
-      <li>🌐 Full-Stack Web Development</li>
-      <li>💻 HTML5, CSS3, JavaScript, Git, GitHub & React</li>
-      <li>🛠️ Practical Project Development & Problem Solving</li>
-      <li>🚀 Continuous Learning & Technical Growth</li>
+      <li>Business management, logistics and operations background</li>
+      <li>Four live projects, from plain JavaScript to React</li>
+      <li>HTML5, CSS3, JavaScript, React, Git and GitHub</li>
+      <li>Learning full-stack development with Codecademy</li>
     </ul>
   `,
 
