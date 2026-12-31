@@ -563,6 +563,7 @@ const showProject = (projectId) => {
 
         <div class="project-actions">
           <a href="https://butiza-hub.github.io/ssa-root-7.7/" target="_blank" rel="noopener noreferrer" class="project-action-btn primary-action">LIVE DEMO</a>
+          <a href="https://github.com/Butiza-hub/ssa-root-7.7" target="_blank" rel="noopener noreferrer" class="project-action-btn">VIEW CODE</a>
         </div>
 
         <div class="project-images">
@@ -714,10 +715,6 @@ const setupContactAnimation = () => {
    MAIN NAVIGATION
 ====================================== */
 
-/* ======================================
-   MAIN NAVIGATION
-====================================== */
-
 const renderPage = () => {
   const { section, project } = parseHash(window.location.hash);
 
@@ -756,11 +753,3 @@ navButtons.forEach((btn) => {
 window.addEventListener("hashchange", renderPage);
 
 renderPage();
-
-/* ======================================
-   INITIAL PAGE
-====================================== */
-
-navButtons[0].classList.add("active");
-
-contentArea.innerHTML = sections["about"];
