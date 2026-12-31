@@ -443,12 +443,10 @@ const showProject = (projectId) => {
         <h3>NVIP — National Vehicle Identification Program</h3>
 
         <p>
-          A vehicle identification and patrol monitoring system designed
-          as a practical digital solution for vehicle verification and
-          law-enforcement-style monitoring. NVIP combines interactive
-          vehicle identification, QR-based access, beacon monitoring,
-          vehicle tracking, status classification, and simulated
-          enforcement alerts within a responsive web interface.
+          A front-end prototype for checking vehicles and supporting patrols.
+          You can identify a vehicle, open its record with a QR code and see
+          its status. The patrol beacon, vehicle records, tracking and
+          enforcement alerts are all simulated.
         </p>
 
         <div class="project-tech-stack">
