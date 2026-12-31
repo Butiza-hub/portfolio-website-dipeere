@@ -565,6 +565,7 @@ const showProject = (projectId) => {
           <span>JavaScript</span>
           <span>Local Storage</span>
           <span>GitHub Pages</span>
+          <span>Mocha</span>
         </div>
 
         <div class="project-actions">
