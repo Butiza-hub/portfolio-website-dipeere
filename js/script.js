@@ -714,41 +714,48 @@ const setupContactAnimation = () => {
    MAIN NAVIGATION
 ====================================== */
 
-navButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const section = btn.getAttribute("data-section");
+/* ======================================
+   MAIN NAVIGATION
+====================================== */
 
-    contentArea.innerHTML = sections[section];
+const renderPage = () => {
+  const { section, project } = parseHash(window.location.hash);
 
-    navButtons.forEach((button) => {
-      button.classList.remove("active");
+  contentArea.innerHTML = sections[section];
+
+  navButtons.forEach((button) => {
+    button.classList.toggle("active", button.dataset.section === section);
+  });
+
+  if (section === "projects") {
+    document.querySelectorAll(".project-link").forEach((link) => {
+      link.classList.toggle("active-project", link.dataset.project === project);
+
+      link.addEventListener("click", () => {
+        window.location.hash = buildHash("projects", link.dataset.project);
+      });
     });
 
-    btn.classList.add("active");
+    showProject(project);
+  }
 
-    /* PROJECT SELECTORS */
+  if (section === "contacts") {
+    setupContactAnimation();
+  }
+};
 
-    if (section === "projects") {
-      document.querySelectorAll(".project-link").forEach((link) => {
-        link.addEventListener("click", () => {
-          document.querySelectorAll(".project-link").forEach((projectLink) => {
-            projectLink.classList.remove("active-project");
-          });
+navButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const section = btn.dataset.section;
+    const project = section === "projects" ? "nvip" : null;
 
-          link.classList.add("active-project");
-
-          showProject(link.dataset.project);
-        });
-      });
-    }
-
-    /* CONTACT ANIMATION */
-
-    if (section === "contacts") {
-      setupContactAnimation();
-    }
+    window.location.hash = buildHash(section, project);
   });
 });
+
+window.addEventListener("hashchange", renderPage);
+
+renderPage();
 
 /* ======================================
    INITIAL PAGE
