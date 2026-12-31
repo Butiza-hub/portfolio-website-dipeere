@@ -104,6 +104,12 @@ const sections = {
           <p>JSX, components and interactive user interfaces</p>
         </div>
 
+        <div class="skill-card">
+          <div class="skill-icon">✓</div>
+          <h3>Testing</h3>
+          <p>Vitest, React Testing Library, Mocha and Chai</p>
+        </div>
+
       </div>
 
     </div>
@@ -512,6 +518,8 @@ const showProject = (projectId) => {
           <span>iTunes Search API</span>
           <span>Web Audio API</span>
           <span>localStorage</span>
+          <span>Vitest</span>
+          <span>React Testing Library</span>
           <span>Git</span>
           <span>GitHub</span>
         </div>
@@ -619,6 +627,8 @@ const showProject = (projectId) => {
           <span>Netlify Functions</span>
           <span>Open-Meteo API</span>
           <span>TMDB API</span>
+          <span>Vitest</span>
+          <span>React Testing Library</span>
           <span>Git</span>
           <span>GitHub</span>
         </div>
