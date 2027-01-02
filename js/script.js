@@ -640,9 +640,15 @@ const showProject = (projectId) => {
         <div class="project-images">
 
           <img
-            src="images/smart-dashboard/landing.png"
+            src="images/smart-dashboard/coast-day.webp"
             class="project-screenshot"
-            alt="Smart Dashboard landing page with a large clock over a mountain scene"
+            alt="Smart Dashboard coast scene by day"
+          >
+
+          <img
+            src="images/smart-dashboard/coast-night.webp"
+            class="project-screenshot"
+            alt="Smart Dashboard coast scene by night"
           >
 
           <img
